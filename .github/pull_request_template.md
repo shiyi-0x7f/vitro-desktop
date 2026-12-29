@@ -22,3 +22,4 @@
 - [ ] 已同步受影响的文档和翻译 / Affected docs and translations updated
 - [ ] 截图、日志和测试仅使用模拟或脱敏数据 / Screenshots, logs and tests contain only synthetic or redacted data
 - [ ] 未修改系统文件、向 Explorer 或 DWM 注入代码或要求关闭安全功能 / No system file changes, Explorer or DWM injection, or disabled security features
+- [ ] 已阅读并同意 [CONTRIBUTING.md](../CONTRIBUTING.md#contributor-license-agreement-cla--贡献者许可协议) 中的贡献者许可协议（AGPL-3.0 与商业双许可授权） / I have read and agree to the CLA in CONTRIBUTING.md (AGPL-3.0 and commercial dual-licensing grant)

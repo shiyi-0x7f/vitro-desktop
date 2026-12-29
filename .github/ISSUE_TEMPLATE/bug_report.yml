@@ -1,5 +1,5 @@
 name: 问题反馈 / Bug report
-description: Vitro桌面运行异常 / Something in Vitro Desktop does not work as it should
+description: Vitro桌面运行异常 / Something in Vitro does not work as it should
 labels: [bug]
 body:
   - type: markdown
@@ -9,7 +9,7 @@ body:
         Thanks for reporting! The easier the problem is to reproduce, the sooner it gets fixed. Chinese or English are both fine.
 
         **收集信息的小提示 / Quick guide**
-        - **Vitro桌面版本 / Vitro Desktop version**：设置中心 › 关于 / Settings › 关于 (About)
+        - **Vitro桌面版本 / Vitro version**：设置中心 › 关于 / Settings › 关于 (About)
         - **Windows 版本 / Windows version**：按 `Win + R`，输入 `winver` 回车，抄下第二行，例如“版本 24H2（OS 内部版本 26100.2454）” / press `Win + R`, type `winver`, press Enter, copy the second line, e.g. "Version 24H2 (OS Build 26100.2454)"
         - **日志 / Logs**：按 `Win + R`，输入 `%LOCALAPPDATA%\Vitro\logs` 回车 / press `Win + R`, type `%LOCALAPPDATA%\Vitro\logs`, press Enter
           - `core.log`：任务栏、开始菜单、台前调度、小组件、通知等的日志；上一份是 `core.1.log` / the taskbar, start menu, Stage Manager, widgets, notifications…; the previous one is `core.1.log`
@@ -49,7 +49,7 @@ body:
   - type: input
     id: version
     attributes:
-      label: Vitro桌面版本 / Vitro Desktop version
+      label: Vitro桌面版本 / Vitro version
       description: 设置中心 › 关于 / Settings › 关于 (About)
       placeholder: "0.1.0"
     validations:
